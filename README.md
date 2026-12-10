@@ -1,6 +1,6 @@
 # Work Intelligence
 
-Public landing page and release distribution location for Work Intelligence.
+Public landing page and release distribution location for Work Intelligence. See [site requirements](REQUIREMENTS.md) for audience, scope and release acceptance.
 
 The site is plain HTML and CSS with no build step, tracking, third-party scripts, or server dependencies. Serve the repository root as static files; GitHub Pages can publish this root directly using branch deployment and `.nojekyll`.
 
